@@ -1,0 +1,56 @@
+{
+  "sequence": [1, 2, 3, 4, 3, 4],
+  "stages": [
+    {
+      "name": "小幅顺逆转身，同时左右转头",
+      "repeat": 3,
+      "pause_seconds": 0.1,
+      "ramp_seconds": 0.1,
+      "yaw_degrees": 20,
+      "head_period_seconds": 0.65,
+      "pitch_degrees": 0,
+      "moves": [
+        {"left_mm_s": 60, "right_mm_s": -60, "seconds": 0.4},
+        {"left_mm_s": -60, "right_mm_s": 60, "seconds": 0.4}
+      ]
+    },
+    {
+      "name": "左前方走，再向右前方走",
+      "repeat": 1,
+      "pause_seconds": 0.1,
+      "ramp_seconds": 0.25,
+      "yaw_degrees": 8,
+      "head_period_seconds": 2.4,
+      "pitch_degrees": 0,
+      "moves": [
+        {"left_mm_s": 30, "right_mm_s": 60, "seconds": 1.9},
+        {"left_mm_s": 60, "right_mm_s": 30, "seconds": 1.9}
+      ]
+    },
+    {
+      "name": "原地顺时针转身，同时左右转头",
+      "repeat": 1,
+      "pause_seconds": 0,
+      "ramp_seconds": 0.1,
+      "yaw_degrees": 18,
+      "head_period_seconds": 0.75,
+      "pitch_degrees": 0,
+      "moves": [
+        {"left_mm_s": 60, "right_mm_s": -60, "seconds": 1.5}
+      ]
+    },
+    {
+      "name": "前后往返，同时快速转头",
+      "repeat": 2,
+      "pause_seconds": 0.05,
+      "ramp_seconds": 0.075,
+      "yaw_degrees": 15,
+      "head_period_seconds": 0.5,
+      "pitch_degrees": 0,
+      "moves": [
+        {"left_mm_s": 60, "right_mm_s": 60, "seconds": 0.325},
+        {"left_mm_s": -60, "right_mm_s": -60, "seconds": 0.325}
+      ]
+    }
+  ]
+}

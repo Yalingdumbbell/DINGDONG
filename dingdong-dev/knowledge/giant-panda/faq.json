@@ -1,0 +1,12 @@
+[
+  {
+    "patterns": ["哪里", "哪儿", "产地", "原产", "来自", "分布", "特产", "住在", "生活在"],
+    "answer": "大熊猫是中国特有的动物，野生大熊猫主要生活在四川、陕西和甘肃的山地竹林里。",
+    "source": "史密森国家动物园 https://nationalzoo.si.edu/animals/giant-panda"
+  },
+  {
+    "patterns": ["吃什么", "吃啥", "食物", "爱吃"],
+    "answer": "大熊猫主要吃竹子。它会用前爪抓住竹子，再用强壮的牙齿和下颌咬碎。",
+    "source": "史密森国家动物园 https://nationalzoo.si.edu/animals/giant-panda"
+  }
+]

@@ -1,0 +1,1 @@
+/* USB transport is not exercised by the host protocol tests. */

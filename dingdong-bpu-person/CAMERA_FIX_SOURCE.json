@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/D-Robotics/hobot_usb_cam/tree/develop",
+  "upstream_archive_sha256": "09b00c9e9245250c3f3939a47b8d962d5293deca4927aec4ae4583c2cb73b6a4",
+  "timestamp_patch": {
+    "file": "include/hobot_usb_cam/utils.hpp",
+    "old": "epoch_time.tv_sec * 1000000 + epoch_time.tv_usec / 1000.0;",
+    "note": "epoch timeval microseconds must not be divided by 1000"
+  },
+  "patched_header_sha256": "622d6ac5ec3f8136015815d11fb0b6432e9ec07f8b2239c8d1f223b768cfbf91",
+  "build_changes": "Disable test-only lint dependencies for production build and install copied SDK camera config in the overlay."
+}

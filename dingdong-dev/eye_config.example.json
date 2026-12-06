@@ -1,0 +1,17 @@
+{
+  "devices": ["http://10.47.81.173", "http://10.47.81.52"],
+  "events": {
+    "idle": "calm",
+    "listening": "curiosity",
+    "thinking": "curiosity",
+    "recognizing": "curiosity",
+    "speaking": "calm",
+    "recognized": "joy",
+    "follow": "alert",
+    "searching": "curiosity",
+    "dance": "joy",
+    "stopped": "calm",
+    "error": "sadness",
+    "sleepy": "sleepy"
+  }
+}

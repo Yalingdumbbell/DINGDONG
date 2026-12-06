@@ -1,0 +1,11 @@
+{
+  "forward_speed_mm_s": 60,
+  "turn_speed_mm_s": 35,
+  "acceleration_mm_s2": 80,
+  "stop_size": 0.12,
+  "full_speed_size": 0.05,
+  "center_deadband": 0.12,
+  "vision_timeout_seconds": 0.25,
+  "nod_degrees": 4,
+  "nod_seconds": 2.0
+}

@@ -1,0 +1,16 @@
+{
+  "forward_speed_mm_s": 40,
+  "minimum_forward_mm_s": 30,
+  "turn_speed_mm_s": 30,
+  "acceleration_mm_s2": 80,
+  "stop_width_ratio": 0.34,
+  "resume_width_ratio": 0.30,
+  "full_speed_width_ratio": 0.17,
+  "center_deadband": 0.12,
+  "stable_frames": 10,
+  "message_timeout_seconds": 0.25,
+  "max_frame_age_seconds": 0.35,
+  "steering_sign": 1,
+  "left_speed_scale": 1.0,
+  "right_speed_scale": 1.0
+}
